@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Charles do Bronx — UFC Fighter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== LOADER ===== -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-text">
+        <span style="--d:0.05s">C</span><span style="--d:0.1s">H</span><span style="--d:0.15s">A</span><span style="--d:0.2s">R</span><span style="--d:0.25s">L</span><span style="--d:0.3s">E</span><span style="--d:0.35s">S</span>
+      </div>
+      <div class="loader-sub">DO BRONX</div>
+      <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+    </div>
+  </div>
+
+  <!-- ===== CURSOR ===== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ===== NAV ===== -->
+  <nav id="nav">
+    <a href="#hero" class="nav-logo">DO <span>BRONX</span></a>
+    <ul class="nav-links">
+      <li><a href="#stats">Recordes</a></li>
+      <li><a href="#story">História</a></li>
+      <li><a href="#fights">Lutas</a></li>
+      <li><a href="#instituto">Instituto</a></li>
+    </ul>
+    <button class="nav-menu-btn" id="menuBtn" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#stats" class="mobile-link">Recordes</a></li>
+      <li><a href="#story" class="mobile-link">História</a></li>
+      <li><a href="#fights" class="mobile-link">Lutas</a></li>
+      <li><a href="#instituto" class="mobile-link">Instituto</a></li>
+    </ul>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero">
+    <div class="hero-bg-overlay"></div>
+    <div class="hero-img" id="heroImg"></div>
+    <div class="hero-cursor-glow" id="heroCursorGlow"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow" data-anim="eyebrow">
+        <span class="eyebrow-dot"></span>
+        Former UFC Lightweight Champion &nbsp;·&nbsp; BMF Champion
+      </p>
+      <h1 class="hero-title">
+        <span class="hero-line" data-anim="line" style="--delay:1.4s"><span>CHARLES</span></span>
+        <span class="hero-line hero-line--accent" data-anim="line" style="--delay:1.55s"><span>DO</span></span>
+        <span class="hero-line" data-anim="line" style="--delay:1.7s"><span>BRONX</span></span>
+      </h1>
+      <div class="hero-meta" data-anim="meta">
+        <p class="hero-desc">De Vicente de Carvalho para o topo do mundo. Uma história de fé, luta e superação sem igual.</p>
+        <a href="#story" class="btn btn--primary magnetic">
+          <span class="btn-text">Conheça a história</span>
+          <span class="btn-arrow">↓</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint" data-anim="scroll">
+      <div class="scroll-line-anim"></div>
+      <span>Scroll</span>
+    </div>
+
+    <div class="hero-flag">🇧🇷</div>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee-section" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-content" id="marqueeContent">
+        <span class="marquee-item">CHARLES DO BRONX</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">CAMPEÃO UFC</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">17 FINALIZAÇÕES</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">21 BONUSES</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">BMF CHAMPION</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">BRASIL</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">CHARLES DO BRONX</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">CAMPEÃO UFC</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">17 FINALIZAÇÕES</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">21 BONUSES</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">BMF CHAMPION</span>
+        <span class="marquee-sep">✦</span>
+        <span class="marquee-item">BRASIL</span>
+        <span class="marquee-sep">✦</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== STATS ===== -->
+  <section id="stats">
+    <div class="container">
+      <div class="stats-header">
+        <div class="reveal">
+          <div class="section-label">Números que definem uma lenda</div>
+          <h2 class="section-title">OS RECORDES<br>DO BRONX</h2>
+        </div>
+        <p class="stats-sub reveal-right">Nenhum lutador na história do UFC acumulou mais finalizações, mais finishes e mais bônus que Charles Oliveira.</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card reveal" style="--sd:0s">
+          <div class="stat-bg-number">17</div>
+          <div class="stat-number" data-target="17">0</div>
+          <div class="stat-label">Finalizações no UFC</div>
+          <div class="stat-desc">Recorde histórico — ninguém finalizou mais no UFC</div>
+        </div>
+        <div class="stat-card reveal" style="--sd:0.1s">
+          <div class="stat-bg-number">21</div>
+          <div class="stat-number" data-target="21">0</div>
+          <div class="stat-label">Finishes totais</div>
+          <div class="stat-desc">Finalizações e nocautes combinados no UFC</div>
+        </div>
+        <div class="stat-card reveal" style="--sd:0.2s">
+          <div class="stat-bg-number">21</div>
+          <div class="stat-number" data-target="21">0</div>
+          <div class="stat-label">Bônus de performance</div>
+          <div class="stat-desc">Recorde de bônus — sempre entregando o show</div>
+        </div>
+        <div class="stat-card reveal" style="--sd:0.3s">
+          <div class="stat-bg-number">37</div>
+          <div class="stat-number" data-target="37">0</div>
+          <div class="stat-label">Vitórias no MMA</div>
+          <div class="stat-desc">Construída com garra, sacrifício e fé inabalável</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STORY ===== -->
+  <section id="story">
+    <div class="story-grid">
+      <div class="story-image-wrap reveal-left">
+        <div class="story-image-inner">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Charles_Oliveira_UFC_273.jpg/800px-Charles_Oliveira_UFC_273.jpg"
+            alt="Charles do Bronx — UFC 273"
+            loading="lazy"
+          />
+          <div class="story-img-overlay"></div>
+        </div>
+        <div class="story-image-tag">Vicente de Carvalho · SP · 🇧🇷</div>
+        <div class="story-year-badge">1989</div>
+      </div>
+      <div class="story-content reveal-right">
+        <div class="section-label">A história</div>
+        <h2 class="section-title story-big-title">
+          DO FAVELA<br>
+          AO <em>TOPO DO</em><br>
+          MUNDO
+        </h2>
+        <div class="story-divider"></div>
+        <p class="story-text">
+          Nascido em 17 de outubro de 1989, na favela de Vicente de Carvalho, Guarujá, São Paulo, Charles Oliveira enfrentou obstáculos desde cedo. Aos 7 anos, um sopro cardíaco e febre reumática fizeram médicos duvidarem de que ele jamais poderia praticar esportes.
+        </p>
+        <p class="story-text">
+          Sua família vendia salgados e papelão para pagar a academia de jiu-jitsu. Aos 12 anos, ele já competia. Aos 17, era campeão estadual. Hoje, é reconhecido como um dos maiores finalizadores da história do MMA.
+        </p>
+        <blockquote class="story-quote">
+          "Eu sabia que um dia estaria aqui. Nunca deixei de acreditar, mesmo quando o mundo duvidava."
+          <cite>— Charles Oliveira</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FIGHTS ===== -->
+  <section id="fights">
+    <div class="container">
+      <div class="fights-header">
+        <div class="reveal">
+          <div class="section-label">Hall of Fame</div>
+          <h2 class="section-title">LUTAS<br>HISTÓRICAS</h2>
+        </div>
+        <a href="#" class="btn btn--outline magnetic reveal-right">
+          <span class="btn-text">Ver carreira completa</span>
+          <span class="btn-arrow">→</span>
+        </a>
+      </div>
+      <div class="fights-grid">
+        <div class="fight-card reveal" style="--sd:0s">
+          <div class="fight-card-inner">
+            <div class="fight-year">Maio 2021 · UFC 262</div>
+            <h3 class="fight-opponent">Michael<br>Chandler</h3>
+            <div class="fight-result win">
+              <span class="result-dot"></span> Vitória · CINTURÃO
+            </div>
+            <div class="fight-method">
+              <strong>Finalização</strong> — RNC — R2<br>
+              <span>Conquista do cinturão Lightweight</span>
+            </div>
+          </div>
+          <div class="fight-card-accent"></div>
+        </div>
+        <div class="fight-card reveal" style="--sd:0.08s">
+          <div class="fight-card-inner">
+            <div class="fight-year">Jun 2022 · UFC 274</div>
+            <h3 class="fight-opponent">Justin<br>Gaethje</h3>
+            <div class="fight-result win">
+              <span class="result-dot"></span> Vitória
+            </div>
+            <div class="fight-method">
+              <strong>Guilhotina</strong> — R1<br>
+              <span>Uma das finalizações mais espetaculares da história</span>
+            </div>
+          </div>
+          <div class="fight-card-accent"></div>
+        </div>
+        <div class="fight-card reveal" style="--sd:0.16s">
+          <div class="fight-card-inner">
+            <div class="fight-year">Dez 2021 · UFC 269</div>
+            <h3 class="fight-opponent">Dustin<br>Poirier</h3>
+            <div class="fight-result win">
+              <span class="result-dot"></span> Vitória · DEFESA
+            </div>
+            <div class="fight-method">
+              <strong>Guilhotina</strong> — R3<br>
+              <span>Defesa do cinturão com show completo</span>
+            </div>
+          </div>
+          <div class="fight-card-accent"></div>
+        </div>
+        <div class="fight-card reveal" style="--sd:0.08s">
+          <div class="fight-card-inner">
+            <div class="fight-year">Out 2024 · UFC 307</div>
+            <h3 class="fight-opponent">Michael<br>Chandler II</h3>
+            <div class="fight-result win">
+              <span class="result-dot"></span> Vitória
+            </div>
+            <div class="fight-method">
+              <strong>Decisão unânime</strong> — 5 rounds<br>
+              <span>Revanche dominante sobre Chandler</span>
+            </div>
+          </div>
+          <div class="fight-card-accent"></div>
+        </div>
+        <div class="fight-card reveal" style="--sd:0.16s">
+          <div class="fight-card-inner">
+            <div class="fight-year">Out 2025 · UFC Fight Night</div>
+            <h3 class="fight-opponent">Mateusz<br>Gamrot</h3>
+            <div class="fight-result win">
+              <span class="result-dot"></span> Vitória
+            </div>
+            <div class="fight-method">
+              <strong>Finalização</strong> — Brasil<br>
+              <span>De volta em casa, de volta ao topo</span>
+            </div>
+          </div>
+          <div class="fight-card-accent"></div>
+        </div>
+        <div class="fight-card fight-card--highlight reveal" style="--sd:0.24s">
+          <div class="fight-card-inner">
+            <div class="fight-year">Mar 2026 · UFC 326</div>
+            <h3 class="fight-opponent">Max<br>Holloway</h3>
+            <div class="fight-result win">
+              <span class="result-dot"></span> Vitória · BMF TITLE
+            </div>
+            <div class="fight-method">
+              <strong>Decisão unânime</strong> — 5 rounds<br>
+              <span>Conquista do título BMF em Las Vegas</span>
+            </div>
+          </div>
+          <div class="fight-card-accent"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== QUOTE ===== -->
+  <section id="quote">
+    <div class="quote-bg-text" aria-hidden="true">"</div>
+    <div class="container">
+      <div class="quote-wrap reveal">
+        <blockquote class="quote-big">
+          "DE ONDE EU VENHO,
+          <span class="quote-accent">NINGUÉM ESPERAVA</span>
+          QUE EU CHEGASSE AQUI.
+          <span class="quote-accent">DEUS FEZ</span>
+          O IMPOSSÍVEL."
+        </blockquote>
+        <cite class="quote-cite">— Charles "Do Bronx" Oliveira</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INSTITUTO ===== -->
+  <section id="instituto">
+    <div class="instituto-grid">
+      <div class="instituto-content reveal-left">
+        <div class="section-label section-label--dark">Além do octógono</div>
+        <h2 class="instituto-title">INSTITUTO<br>CHARLES<br>DO BRONX</h2>
+        <p class="instituto-text">
+          Fundado em 2012, o Instituto Charles do Bronx oferece aulas gratuitas de jiu-jitsu, educação básica, apoio nutricional e atividades culturais para crianças e adolescentes de comunidades carentes do Guarujá.
+        </p>
+        <p class="instituto-text">
+          Em 2025, Charles foi introduzido ao <strong>UFC Hall of Fame</strong> pelo Forrest Griffin Community Award — reconhecendo o impacto transformador na vida de mais de 150 jovens.
+        </p>
+        <div class="instituto-stats">
+          <div class="i-stat">
+            <div class="i-stat-num">150+</div>
+            <div class="i-stat-label">Jovens atendidos</div>
+          </div>
+          <div class="i-stat">
+            <div class="i-stat-num">2012</div>
+            <div class="i-stat-label">Fundação</div>
+          </div>
+          <div class="i-stat">
+            <div class="i-stat-num">100%</div>
+            <div class="i-stat-label">Gratuito</div>
+          </div>
+          <div class="i-stat">
+            <div class="i-stat-num">HoF</div>
+            <div class="i-stat-label">UFC 2025</div>
+          </div>
+        </div>
+      </div>
+      <div class="instituto-card reveal-right">
+        <div class="i-card-header">
+          <span class="i-card-title">O que oferecemos</span>
+          <span class="i-card-tag">Guarujá · SP</span>
+        </div>
+        <ul class="i-card-list">
+          <li><span class="i-list-dot"></span>Aulas gratuitas de Jiu-Jitsu</li>
+          <li><span class="i-list-dot"></span>Reforço escolar e educação básica</li>
+          <li><span class="i-list-dot"></span>Apoio nutricional e alimentação</li>
+          <li><span class="i-list-dot"></span>Atividades culturais e esportivas</li>
+          <li><span class="i-list-dot"></span>Mentoria e desenvolvimento pessoal</li>
+          <li><span class="i-list-dot"></span>Suporte a famílias vulneráveis</li>
+        </ul>
+        <div class="i-card-footer">
+          <div class="i-award">
+            <span class="i-award-icon">🏆</span>
+            <div>
+              <div class="i-award-title">UFC Hall of Fame</div>
+              <div class="i-award-sub">Forrest Griffin Community Award 2025</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">CHARLES <span>DO BRONX</span></div>
+          <p class="footer-tagline">Vicente de Carvalho · Guarujá · Brasil</p>
+        </div>
+        <nav class="footer-nav">
+          <a href="#stats">Recordes</a>
+          <a href="#story">História</a>
+          <a href="#fights">Lutas</a>
+          <a href="#instituto">Instituto</a>
+        </nav>
+        <div class="footer-social">
+          <a href="#" class="social-btn magnetic" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" class="social-btn magnetic" aria-label="YouTube">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75,15.02 15.5,12 9.75,8.98" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" class="social-btn magnetic" aria-label="Twitter/X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 Charles Oliveira. Todos os direitos reservados.</p>
+        <div class="footer-flag">🇧🇷</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
